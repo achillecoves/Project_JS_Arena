@@ -1,0 +1,198 @@
+/* ========================= */
+/* GLOBAL */
+/* ========================= */
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  color: #eaeaea;
+  background-color: #0b0e13;
+  overflow: hidden;
+}
+
+/* ========================= */
+/* BACKGROUND */
+/* ========================= */
+.background {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at 20% 20%, #1e2a3a 0%, transparent 40%),
+    radial-gradient(circle at 80% 30%, #3a1e2f 0%, transparent 45%),
+    radial-gradient(circle at 50% 80%, #1e3a2a 0%, transparent 45%),
+    linear-gradient(180deg, #0b0e13, #05070a);
+  z-index: -1;
+}
+
+/* ========================= */
+/* NAVBAR */
+/* ========================= */
+.game-navbar {
+  height: 56px;
+  background: rgba(10, 12, 16, 0.85);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+}
+
+.game-title {
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 1.05rem;
+}
+
+.game-subtitle {
+  font-size: 0.75rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #9ca3af;
+}
+
+/* ========================= */
+/* WRAPPER & LAYOUT */
+/* ========================= */
+.portal-wrapper {
+  height: calc(100vh - 56px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.portal-layout {
+  display: flex;
+  gap: 24px;
+  align-items: stretch;
+}
+
+/* ========================= */
+/* DASHBOARD CARD */
+/* ========================= */
+.portal-card {
+  flex: 0 0 900px; /* largeur FIXE */
+  background: rgba(15, 17, 22, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 2rem;
+}
+
+.portal-wide {
+  max-width: 900px;
+}
+
+/* ========================= */
+/* TITLES */
+/* ========================= */
+h2 {
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 1.5rem;
+}
+
+/* ========================= */
+/* INPUT */
+/* ========================= */
+.game-input {
+  background: rgba(20, 22, 28, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #f1f5f9;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.game-input::placeholder {
+  color: #8b93a1;
+}
+
+.game-input:focus {
+  border-color: #6b7280;
+  box-shadow: none;
+}
+
+/* ========================= */
+/* BUTTON */
+/* ========================= */
+.btn-play {
+  background: linear-gradient(135deg, #2c2f36, #3a3f48);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 2px;
+  border-radius: 8px;
+  padding: 12px 18px;
+}
+
+.btn-play:hover {
+  background: linear-gradient(135deg, #3a3f48, #4b5563);
+}
+
+/* ========================= */
+/* GRID */
+/* ========================= */
+.portal-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/* ========================= */
+/* BOX */
+/* ========================= */
+.portal-box {
+  background: rgba(20, 22, 28, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+}
+
+.portal-box-title {
+  font-size: 0.75rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #9ca3af;
+  text-align: center;
+  padding: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.portal-box-content {
+  flex: 1;
+  padding: 12px;
+  overflow-y: auto;
+}
+
+.portal-box-content::-webkit-scrollbar {
+  display: none;
+}
+
+/* ========================= */
+/* PLAYER PANEL */
+/* ========================= */
+.player-panel {
+  flex: 0 0 280px; /* largeur FIXE */
+  background: rgba(15, 17, 22, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 1.5rem;
+}
+
+.player-panel-title {
+  text-align: center;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #9ca3af;
+  margin-bottom: 1rem;
+}
+
+.player-stats div {
+  margin-bottom: 8px;
+}

@@ -1,0 +1,120 @@
+/* ===================================================== */
+/* RESET & GLOBAL                                        */
+/* ===================================================== */
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  color: #eaeaea;
+  background-color: #0b0e13;
+  overflow: hidden;
+}
+
+/* ===================================================== */
+/* BACKGROUND                                            */
+/* ===================================================== */
+.background {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+
+  background:
+    radial-gradient(circle at 20% 20%, #1e2a3a 0%, transparent 40%),
+    radial-gradient(circle at 80% 30%, #3a1e2f 0%, transparent 45%),
+    radial-gradient(circle at 50% 80%, #1e3a2a 0%, transparent 45%),
+    linear-gradient(180deg, #0b0e13, #05070a);
+}
+
+/* ===================================================== */
+/* NAVBAR                                                */
+/* ===================================================== */
+.game-navbar {
+  height: 56px;
+  display: flex;
+  align-items: center;
+
+  background: rgba(10, 12, 16, 0.85);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.game-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #e5e7eb;
+}
+
+.game-subtitle {
+  font-size: 0.75rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #9ca3af;
+}
+
+/* ===================================================== */
+/* MAIN LAYOUT                                           */
+/* ===================================================== */
+.game-wrapper {
+  height: calc(100vh - 56px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===================================================== */
+/* GAME LAYOUT                                           */
+/* ===================================================== */
+.game-layout {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+/* ===================================================== */
+/* HUD COLUMN                                            */
+/* ===================================================== */
+.hud-column {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ===================================================== */
+/* GAME CARD (COMMUN)                                    */
+/* ===================================================== */
+.game-card {
+  padding: 12px;
+  border-radius: 16px;
+
+  background: rgba(15, 17, 22, 0.92);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* ===================================================== */
+/* HUD CARD                                              */
+/* ===================================================== */
+.hud-card {
+  padding: 10px;
+}
+
+/* ===================================================== */
+/* CANVAS                                                */
+/* ===================================================== */
+#monCanvas,
+#monCanvasDeux,
+#monCanvasTrois {
+  display: block;
+  border-radius: 10px;
+
+  background-color: #0b0e13;
+}
+
+

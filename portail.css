@@ -1,0 +1,199 @@
+/* ========================= */
+/* GLOBAL */
+/* ========================= */
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #eaeaea;
+  overflow: hidden; /* PAS de scroll global */
+  background-color: #0b0e13;
+}
+
+/* ========================= */
+/* BACKGROUND */
+/* ========================= */
+.background {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at 20% 20%, #1e2a3a 0%, transparent 40%),
+    radial-gradient(circle at 80% 30%, #3a1e2f 0%, transparent 45%),
+    radial-gradient(circle at 50% 80%, #1e3a2a 0%, transparent 45%),
+    linear-gradient(180deg, #0b0e13, #05070a);
+  z-index: -1;
+}
+
+/* ========================= */
+/* NAVBAR */
+/* ========================= */
+.game-navbar {
+  height: 56px;
+  background: rgba(10, 12, 16, 0.85);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+}
+
+.game-title {
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #e5e7eb;
+  font-size: 1.05rem;
+}
+
+.game-subtitle {
+  font-size: 0.75rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #9ca3af;
+}
+
+/* ========================= */
+/* MAIN WRAPPER */
+/* ========================= */
+.portal-wrapper {
+  height: calc(100vh - 56px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+/* ========================= */
+/* PORTAL CARD */
+/* ========================= */
+.portal-card {
+  width: 100%;
+  max-width: 440px;
+  background: rgba(15, 17, 22, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 2rem;
+  box-sizing: border-box;
+}
+
+/* ========================= */
+/* TITLES */
+/* ========================= */
+h2 {
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #e5e7eb;
+}
+
+/* ========================= */
+/* LABELS */
+/* ========================= */
+.form-label {
+  font-size: 0.85rem;
+  color: #bfc6d0;
+  margin-bottom: 4px;
+}
+
+/* ========================= */
+/* INPUTS */
+/* ========================= */
+.game-input {
+  background: rgba(20, 22, 28, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #f1f5f9;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.game-input::placeholder {
+  color: #8b93a1;
+}
+
+.game-input:focus {
+  border-color: #6b7280;
+  box-shadow: none;
+}
+
+/* ========================= */
+/* SPRITE CONTAINER */
+/* ========================= */
+.sprite-container {
+  height: 180px;
+  background: rgba(20, 22, 28, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  padding: 5px;
+  overflow: hidden; /* PAS de scroll ici */
+}
+
+/* ========================= */
+/* SPRITE GRID (SCROLLABLE) */
+/* ========================= */
+.sprite-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(64px, 1fr));
+  gap: 12px;
+  height: 100%;
+  overflow-y: overlay; /* scroll natif moderne, fin et par-dessus */
+  padding: 2px;
+  box-sizing: border-box;
+}
+
+/* SUPPRIMER toute ancienne scrollbar custom */
+.sprite-container::-webkit-scrollbar,
+.sprite-grid::-webkit-scrollbar {
+  display: none;
+}
+
+/* ========================= */
+/* SPRITE ITEM */
+/* ========================= */
+.sprite-item {
+  background: rgba(20, 22, 28, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  cursor: pointer;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s, border 0.2s, box-shadow 0.2s;
+}
+
+.sprite-item:hover {
+  transform: scale(1.05);
+}
+
+.sprite-item.active {
+  border: 2px solid #4ade80;
+  box-shadow: 0 0 12px rgba(74, 222, 128, 0.6);
+}
+
+/* CANVAS */
+.sprite-item canvas {
+  width: 90%;
+  height: 90%;
+  image-rendering: pixelated;
+}
+
+/* ========================= */
+/* PLAY BUTTON */
+/* ========================= */
+.btn-play {
+  background: linear-gradient(135deg, #2c2f36, #3a3f48);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 2px;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.btn-play:hover {
+  background: linear-gradient(135deg, #3a3f48, #4b5563);
+}
